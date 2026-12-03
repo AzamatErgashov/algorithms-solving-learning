@@ -8,20 +8,28 @@ total = 1
 total2 = 1
 prefix = []
 suffix = []
+result = []
 
-for i in n:
-    n.pop(left)
-    for item in n:
-        total * =
-    left += 1
-    # total *= i
-    # prefix.append(total)
-    # total2 *= n[right]
-    # suffix.append(total2)
-    # # print(right)
-    # right -= 1
+for i in n :
+    print(i)
+    total *= i
+    prefix.append(total)
+    total2 *= n[right]
+    suffix.append(total2)
+    right -= 1
 
+suffix.reverse()
 
+for i in range(len(n)):
+    left, right = 1, 1
+    if i > 0:
+        left = prefix[i-1]
+    if i < len(n) - 1:
+        right = suffix[i+1]
+    prod = left * right
+    result.append(prod)
 
-# print(prefix)
-# print(suffix)
+print('prefix' , prefix)
+print('suffix', suffix)
+result.reverse()
+print(result)
