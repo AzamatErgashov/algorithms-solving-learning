@@ -12,8 +12,7 @@ suffix = []
 for i in n:
     n.pop(left)
     for item in n:
-        total *= n
-
+        total * =
     left += 1
     # total *= i
     # prefix.append(total)
