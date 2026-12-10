@@ -3,7 +3,7 @@ def isupper(my_string):
     for ch in my_string:
         if not start <= ord(ch) <= end:
             return False
-        return True
+    return True
 
 
 def islower(my_string):
@@ -11,11 +11,9 @@ def islower(my_string):
     for ch in my_string:
         if not start <= ord(ch) <= end:
             return False
-        return True
+    return True
 
-def capital(word):
+def detectCapitalUse(word: str) -> bool:
     if isupper(word) or islower(word):
         return True
     return isupper(word[:1]) and islower(word[1:])
-
-print(capital('saalom'))
